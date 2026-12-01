@@ -24,6 +24,12 @@ module.exports = [
     }
   },
   {
+    files: ['cypress/support/**/*.js'],
+    languageOptions: {
+      sourceType: 'module'
+    }
+  },
+  {
     ignores: [
       'node_modules/**',
       'cypress/screenshots/**',
