@@ -4,17 +4,20 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-  "cy:open": "cypress open",
-  "cy:run": "cypress run",
-  "cy:chrome": "cypress run --browser chrome",
-  "cy:headed": "cypress run --headed",
-  "lint": "eslint ."
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:chrome": "cypress run --browser chrome",
+    "cy:headed": "cypress run --headed",
+    "lint": "eslint ."
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
-    "cypress": "^16.2.1"
+    "@eslint/js": "^10.0.1",
+    "cypress": "^16.2.1",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0"
   }
 }
