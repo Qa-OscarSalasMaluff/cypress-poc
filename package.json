@@ -4,10 +4,11 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "cy:open": "cypress open",
-    "cy:run": "cypress run",
-    "cy:chrome": "cypress run --browser chrome",
-    "cy:headed": "cypress run --headed"
+  "cy:open": "cypress open",
+  "cy:run": "cypress run",
+  "cy:chrome": "cypress run --browser chrome",
+  "cy:headed": "cypress run --headed",
+  "lint": "eslint ."
   },
   "keywords": [],
   "author": "",
